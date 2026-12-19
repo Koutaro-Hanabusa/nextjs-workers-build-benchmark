@@ -17,10 +17,12 @@ Measured on 2026-12-19 on Apple M4, macOS 27.0.1, Node v24.20.0, with hyperfine 
 
 | Variant | Mean | Min–max | Relative |
 | --- | ---: | ---: | ---: |
-| Next.js | 1.93 s ± 0.09 | 1.80–2.05 s | 1.00 |
-| OpenNext | 6.71 s ± 0.32 | 6.47–7.23 s | 3.47 |
-| Vinext | 2.48 s ± 0.11 | 2.30–2.61 s | 1.28 |
-| Upwind | 7.07 s ± 0.13 | 6.91–7.22 s | 3.65 |
+| Next.js | 1.77 s ± 0.12 | 1.56–1.86 s | 1.00 |
+| OpenNext | 6.44 s ± 0.10 | 6.31–6.56 s | 3.65 |
+| Vinext | 2.31 s ± 0.04 | 2.25–2.34 s | 1.31 |
+| Upwind | 6.95 s ± 0.58 | 6.68–7.99 s | 3.94 |
+
+hyperfine flagged a statistical outlier in the Upwind runs (one run at 7.99 s). The raw measurements are in [`results/hyperfine/`](./results/hyperfine).
 
 Build output, by [`scripts/inspect.mjs`](./scripts/inspect.mjs) ([full report](./results/inspect.md)):
 
