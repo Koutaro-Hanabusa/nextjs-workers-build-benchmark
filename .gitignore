@@ -1,0 +1,16 @@
+node_modules/
+.direnv/
+result
+result-*
+# Copied from shared/app by scripts/sync-app.sh
+apps/*/app/
+# Build outputs
+.next/
+.open-next/
+.arkor/
+.upwind/
+.wrangler/
+dist/
+.vinext/
+.cloudflare/
+next-env.d.ts
